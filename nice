@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clash Royale Clone</title>
+    <link rel="stylesheet" href="style.css"> <!-- Link to your CSS file for styling -->
+</head>
+<body>
+    <div id="game-container">
+        <header id="player-info">
+            <div class="player-stats">Player 1: <span id="player1-name">You</span> - <span id="player1-trophies">1200</span> Trophies</div>
+            <div class="player-stats">Player 2: <span id="player2-name">Opponent</span> - <span id="player2-trophies">1150</span> Trophies</div>
+        </header>
+
+        <main id="game-board">
+            <!-- This area would contain the visual representation of the arena, towers, and troops -->
+            <div id="arena">
+                <!-- Towers, bridge, and other static elements of the arena go here -->
+            </div>
+            <div id="troops-on-field">
+                <!-- Dynamically added troop elements would appear here -->
+            </div>
+        </main>
+
+        <footer id="player-hand">
+            <div id="elixir-bar">
+                <!-- Elixir bar and current elixir amount -->
+                <div class="elixir-crystal"></div>
+                <div class="elixir-crystal"></div>
+                <!-- ... more elixir crystals ... -->
+                <span id="current-elixir">5</span>
+            </div>
+            <div id="card-slots">
+                <!-- Card elements for the player's hand -->
+                <div class="card" id="card1">Card 1</div>
+                <div class="card" id="card2">Card 2</div>
+                <div class="card" id="card3">Card 3</div>
+                <div class="card" id="card4">Card 4</div>
+            </div>
+            <div id="next-card">Next Card: <span id="next-card-name">Card 5</span></div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script> <!-- Link to your JavaScript file for game logic -->
+</body>
+</html>
